@@ -17,7 +17,6 @@ A carefully crafted GNOME setup that replicates the look & feel of macOS — inc
 - 🧊 Blur effects across shell and menus
 - 🎞 Smooth animations
 - 🪟 Native-feeling window behavior
-- 🚀 Dock with magnification
 - 🧠 Mission Control–like workflow
 - 🔍 Spotlight-style search
 - 🖐 Touchpad gestures support
