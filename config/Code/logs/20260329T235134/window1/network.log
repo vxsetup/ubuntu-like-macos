@@ -1,5 +1,0 @@
-2026-03-29 23:52:39.891 [error] #78: https://marketplace.visualstudio.com/_apis/public/gallery/vscode/ms-vscode-remote/remote-containers/latest - error GET Canceled
-2026-03-29 23:52:39.891 [error] #79: https://marketplace.visualstudio.com/_apis/public/gallery/vscode/ms-kubernetes-tools/vscode-kubernetes-tools/latest - error GET Canceled
-2026-03-29 23:52:39.891 [error] #80: https://marketplace.visualstudio.com/_apis/public/gallery/vscode/vscodevim/vim/latest - error GET Canceled
-2026-03-29 23:52:39.891 [error] #81: https://marketplace.visualstudio.com/_apis/public/gallery/vscode/eamodio/gitlens/latest - error GET Canceled
-2026-03-29 23:52:39.891 [error] #82: https://marketplace.visualstudio.com/_apis/public/gallery/extensionquery - error POST Canceled
