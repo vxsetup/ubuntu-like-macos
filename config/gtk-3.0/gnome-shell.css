@@ -1,0 +1,19 @@
+#searchEntry {
+    padding: 8px 16px;           /* внутренние отступы – влияют на высоту и ширину */
+    font-size: 16pt;             /* размер текста */
+    border-radius: 32px;         /* скругление */
+    background-color: rgba(0, 0, 0, 0.6);  /* цвет фона */
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    color: #ffffff;
+    icon-size: 24px;             /* размер иконки лупы */
+}
+
+#searchEntry:focus {
+    background-color: rgba(0, 0, 0, 0.75);
+    border: 1px solid rgba(255, 255, 255, 0.5);
+}
+
+
+.cycler-highlight {
+    border: none;
+}

@@ -1,0 +1,27 @@
+/* ===== App Grid Background & Card Style ===== */
+#app-grid .view, .app-icon {
+    background-color: rgba(46,46,46,0.7);
+    backdrop-filter: blur(12px);
+    border-radius: 16px;
+    transition: all 0.2s ease;
+}
+
+/* Hover эффекты карточек */
+#app-grid .view:hover, .app-icon:hover {
+    background-color: rgba(46,46,46,0.85);
+    transform: scale(1.05);
+}
+
+/* ===== Search Box (Spotlight-like) ===== */
+#overview-search {
+    background-color: rgba(46,46,46,0.7);
+    border-radius: 12px;
+    color: #E0E0E0;
+    padding: 6px 12px;
+    font-family: "SF Pro Display", sans-serif;
+}
+
+/* ===== Overview App Grid Animation ===== */
+#app-grid .view {
+    transition: transform 0.2s ease, background-color 0.2s ease;
+}

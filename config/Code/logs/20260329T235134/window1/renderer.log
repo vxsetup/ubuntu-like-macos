@@ -1,0 +1,18 @@
+2026-03-29 23:51:35.214 [info] Started local extension host with pid 26125.
+2026-03-29 23:51:35.285 [info] Started initializing default profile extensions in extensions installation folder. file:///home/vxs/.vscode/extensions
+2026-03-29 23:51:35.474 [info] Completed initializing default profile extensions in extensions installation folder. file:///home/vxs/.vscode/extensions
+2026-03-29 23:51:36.085 [info] Settings Sync: Account status changed from uninitialized to unavailable
+2026-03-29 23:51:38.161 [info] [perf] Render performance baseline is 13ms
+2026-03-29 23:52:39.893 [error] Cancelled: Canceled: Canceled
+    at WJe.getLatestRawGalleryExtension (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:1766:53561)
+    at async WJe.getLatestRawGalleryExtensionWithFallback (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:1766:52065)
+    at async WJe.getLatestGalleryExtension (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:1766:40481)
+    at async vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:1766:39738
+    at async Promise.all (index 1)
+    at async WJe.getExtensionsUsingResourceApi (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:1766:39692)
+    at async WJe.getExtensions (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:1766:38154)
+    at async DQ.getExtensions (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:3311:21090)
+    at async GGt.getInstallableRecommendations (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:3307:20963)
+    at async GGt.getAllRecommendationsModel (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:3307:24604)
+    at async GGt.queryGallery (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:3307:16684)
+    at async vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:3307:5963

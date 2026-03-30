@@ -1,0 +1,22 @@
+00:00:00.319789 VirtualBox GUI VM Selector Window 7.0.16_Ubuntu r162802 linux.amd64 (Mar 11 2026 17:38:49) release log
+00:00:00.319790 Log opened 2026-03-29T16:43:46.747688000Z
+00:00:00.319791 Build Type: release
+00:00:00.319795 OS Product: Linux
+00:00:00.319795 OS Release: 6.17.0-19-generic
+00:00:00.319796 OS Version: #19~24.04.2-Ubuntu SMP PREEMPT_DYNAMIC Fri Mar  6 23:08:46 UTC 2
+00:00:00.319817 DMI Product Name: B650M Pro RS
+00:00:00.319825 DMI Product Version: Default string
+00:00:00.319832 Firmware type: UEFI
+00:00:00.319894 Secure Boot: Disabled
+00:00:00.319930 Host RAM: 31677MB (30.9GB) total, 26276MB (25.6GB) available
+00:00:00.319934 Executable: /usr/lib/virtualbox/VirtualBox
+00:00:00.319934 Process ID: 19171
+00:00:00.319934 Package type: LINUX_64BITS_GENERIC (OSE)
+00:00:00.319960 Qt version: 5.15.13
+00:00:00.320341 GUI: UIMediumEnumerator: Initial medium-enumeration finished!
+00:00:00.331613 GUI: UIMediumEnumerator: Medium-enumeration started...
+00:00:00.331628 GUI: UIMediumEnumerator: Medium-enumeration finished!
+00:00:00.652912 GUI: UIDesktopWidgetWatchdog::sltHandleHostScreenAvailableGeometryCalculated: Screen 0 work area is actually resized to: 1440x943 x 2560x1410
+00:00:00.662644 GUI: UIDesktopWidgetWatchdog::sltHandleHostScreenAvailableGeometryCalculated: Screen 1 work area is actually resized to: 1440x943 x 2560x1410
+00:00:03.965136 GUI: UICommon: Handling aboutToQuit request..
+00:00:04.986465 GUI: UICommon: aboutToQuit request handled!

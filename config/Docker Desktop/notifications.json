@@ -1,0 +1,42 @@
+{
+	"notifications": [
+		{
+			"guid": "bb99bdfe-c866-45cd-83ae-02fb15c1c3e6",
+			"timestamp": 1774803010708,
+			"read": false,
+			"displayState": "background",
+			"notification": {
+				"message": "Sign in to share images and collaborate with your team",
+				"icon": "disconnected",
+				"type": "action-result",
+				"operation": "user-log-in",
+				"ephemeral": false,
+				"title": "You are signed out",
+				"actionText": "Sign in",
+				"action": {
+					"action": "open-login",
+					"params": {}
+				}
+			}
+		},
+		{
+			"guid": "a5c3e6a7-ff68-434e-9b65-627df303fa9f",
+			"timestamp": 1774803018728,
+			"read": false,
+			"displayState": "background",
+			"notification": {
+				"message": "How was your experience installing Docker Desktop?",
+				"icon": "campaign",
+				"type": "feedback",
+				"ephemeral": false,
+				"actionText": "Give feedback",
+				"action": {
+					"action": "open-external-url",
+					"params": {
+						"url": "https://docker.qualtrics.com/jfe/form/SV_6AaVyp25bygjirY?DD_Version=4.66.1&Mode=local&Tab=Install%2BComplete&OS=Linux"
+					}
+				}
+			}
+		}
+	]
+}
