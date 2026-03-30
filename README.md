@@ -7,7 +7,7 @@
 A carefully crafted GNOME setup that replicates the look & feel of macOS — including blur, animations, Mission Control-like workflow, and polished UI.
 
 
-<<img width="2560" height="1440" alt="image" src="https://github.com/user-attachments/assets/6d4327c4-b59c-4563-873f-53a0f2b755a3" />
+<img width="2560" height="1440" alt="image" src="https://github.com/user-attachments/assets/6d4327c4-b59c-4563-873f-53a0f2b755a3" />
 
 ---
 
@@ -75,7 +75,7 @@ gnome-completed@qwreey
 ## 🚀 Installation
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/dotfiles.git
+git clone https://github.com/vxsetup/dotfiles.git
 cd dotfiles
 bash install.sh
 ```
