@@ -74,8 +74,8 @@ gnome-completed@qwreey
 ## 🚀 Installation
 
 ```bash
-git clone https://github.com/vxsetup/dotfiles.git
-cd dotfiles
+git clone https://github.com/vxsetup/ubuntu-like-macos.git
+cd ubuntu-like-macos/
 bash install.sh
 ```
 
